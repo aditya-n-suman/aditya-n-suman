@@ -36,7 +36,7 @@ Some of the engineering initiatives I've led include:
 
 ## 🛠 Featured Engineering Projects
 
-### 🔹 Critical CSS Generator
+### 🔹 [Critical CSS Generator](https://github.com/aditya-n-suman/critical-css)
 
 Automated extraction and injection of above-the-fold CSS for SSR applications.
 
@@ -50,7 +50,7 @@ Automated extraction and injection of above-the-fold CSS for SSR applications.
 
 ---
 
-### 🔹 Dynamic Module Federation
+### 🔹 [Dynamic Module Federation](https://github.com/abc-utils/dynamic-module-federation)
 
 Runtime configurable micro-frontend platform.
 
@@ -64,7 +64,7 @@ Runtime configurable micro-frontend platform.
 
 ---
 
-### 🔹 Knowledge Ingestor CLI
+### 🔹 [Knowledge Ingestor CLI](https://github.com/aditya-n-suman/knowledge-ingestor)
 
 CLI that converts large codebases into structured, token-efficient context for AI coding assistants.
 
@@ -77,19 +77,19 @@ CLI that converts large codebases into structured, token-efficient context for A
 
 ---
 
-### 🔹 Universal React Abstraction Layer
+### 🔹 [Universal React Abstraction Layer](https://github.com/aditya-n-suman/universal-react-v2)
 
 Compatibility layer enabling framework-independent React applications across SSR and SPA environments.
 
 ---
 
-### 🔹 Mini Search Engine
+### 🔹 [Mini Search Engine](https://github.com/aditya-n-suman/mini-search-engine)
 
 Offline crawler implementing PageRank-based ranking and indexing.
 
 ---
 
-### 🔹 Weather Forecast Dashboard
+### 🔹 [Weather Forecast Dashboard](https://github.com/aditya-n-suman/weather-prediction-be)
 
 Full-stack weather application using Backend-for-Frontend architecture.
 
